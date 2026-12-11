@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rss-trends-mcp"
+version = "0.1.0"
+description = "RSS MCP server: lets Claude and other AI assistants read RSS and Atom feeds, find trending topics and search headlines. Zero dependencies, no API key."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+keywords = ["mcp", "mcp-server", "model-context-protocol", "python", "ai-agents", "claude", "claude-code", "cursor", "developer-tools", "rss", "rss-reader", "atom-feed", "news", "news-aggregator", "trends"]
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/NHTanvir/rss-trends-mcp"
+
+[project.scripts]
+rss-trends-mcp = "rss_trends_mcp:main"
+
+[tool.setuptools]
+py-modules = ["rss_trends_mcp"]
